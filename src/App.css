@@ -1,0 +1,122 @@
+
+.temporary-section {
+  padding: 110px 12%;
+}
+
+.temporary-section > span {
+  font-size: 12px;
+  color: #777;
+  letter-spacing: 3px;
+}
+
+.temporary-section h2 {
+  font-size: clamp(35px, 5vw, 75px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -2px;
+  max-width: 900px;
+  margin: 30px 0;
+}
+
+.temporary-section p {
+  max-width: 700px;
+  font-size: 20px;
+  line-height: 1.8;
+  color: #555;
+}
+
+.work-list {
+  margin-top: 50px;
+}
+
+.work-list a,
+.work-list div {
+  display: block;
+  padding: 30px 0;
+  font-size: clamp(22px, 3vw, 40px);
+  border-bottom: 1px solid #ddd;
+  transition: color 0.3s ease;
+}
+
+.work-list a:hover {
+  color: #455ce9;
+}
+
+.temporary-footer {
+  background: #1c1d20;
+  color: white;
+  padding: 100px 12% 40px;
+}
+
+.temporary-footer h2 {
+  font-size: clamp(45px, 7vw, 100px);
+  font-weight: 500;
+  letter-spacing: -3px;
+  margin-bottom: 35px;
+}
+
+.temporary-footer > a {
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: 50px 0;
+}
+
+.social-links a:hover {
+  color: #a2afff;
+}
+
+.temporary-footer small {
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .temporary-section,
+  .temporary-footer {
+    padding: 70px 6%;
+  }
+}
+.about-action {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+.footer-action {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 35px;
+}
+
+.reveal {
+  will-change: transform, opacity;
+}
+
+.temporary-section {
+  overflow: hidden;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+@media (max-width: 768px) {
+  .about-action {
+    justify-content: flex-start;
+  }
+
+  .footer-action {
+    justify-content: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    will-change: auto;
+  }
+}

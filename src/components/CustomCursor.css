@@ -1,0 +1,37 @@
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 9998;
+  opacity: 0;
+  mix-blend-mode: difference;
+}
+
+.cursor-ring {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border: 1px solid white;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition:
+    width 0.3s ease,
+    height 0.3s ease,
+    background 0.3s ease;
+}
+
+.cursor-active .cursor-ring {
+  width: 60px;
+  height: 60px;
+  background: white;
+}
+
+@media (pointer: coarse),
+       (prefers-reduced-motion: reduce) {
+  .custom-cursor {
+    display: none;
+  }
+}

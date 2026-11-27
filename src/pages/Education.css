@@ -1,0 +1,164 @@
+.education-section {
+  padding: 110px 12%;
+  background: #fafafa;
+  color: #1c1d20;
+}
+
+.education-label {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #777;
+}
+
+.education-heading {
+  font-size: clamp(40px, 6vw, 90px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.06em;
+  margin: 35px 0 55px;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.education-card {
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 18px;
+  padding: 35px;
+  transition: 0.4s ease;
+}
+
+.education-card:hover {
+  border-color: #455ce9;
+  box-shadow: 0 15px 40px #0000000d;
+}
+
+.education-icon {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: #e9ecff;
+  color: #455ce9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.education-status {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #777;
+}
+
+.education-card h3 {
+  font-size: 29px;
+  font-weight: 500;
+  letter-spacing: -1px;
+  margin: 15px 0;
+}
+
+.education-card p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.education-year {
+  display: inline-block;
+  padding: 10px 17px;
+  border-radius: 100px;
+  background: #e9ecff;
+  color: #455ce9;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+.resume-banner {
+  margin-top: 40px;
+  padding: 40px;
+  background: #1c1d20;
+  color: white;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.resume-banner span {
+  color: #aaa;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.resume-banner h3 {
+  font-size: clamp(26px, 3vw, 42px);
+  font-weight: 500;
+  letter-spacing: -1.5px;
+  margin: 15px 0;
+}
+
+.resume-banner p {
+  color: #bbb;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.resume-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.resume-buttons a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px 22px;
+  border: 1px solid #666;
+  border-radius: 100px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.resume-buttons a:hover {
+  background: white;
+  color: #1c1d20;
+}
+
+.resume-buttons .resume-download {
+  background: #455ce9;
+  border-color: #455ce9;
+}
+
+@media (max-width: 768px) {
+  .education-section {
+    padding: 75px 6%;
+  }
+
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-card {
+    padding: 25px;
+  }
+
+  .resume-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+  }
+
+  .resume-buttons {
+    width: 100%;
+  }
+}

@@ -1,0 +1,317 @@
+.about-section {
+  padding: 110px 12%;
+  background: #fafafa;
+  color: #1c1d20;
+  overflow: hidden;
+}
+
+/* Section header */
+
+.about-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 45px;
+}
+
+.about-label {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #777;
+}
+
+.freelance-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #27844d;
+}
+
+.freelance-dot {
+  width: 9px;
+  height: 9px;
+  background: #27ae60;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #27ae6066;
+  animation: freelancePulse 2s infinite;
+}
+
+@keyframes freelancePulse {
+  50% {
+    opacity: 0.4;
+  }
+}
+
+/* Main heading */
+
+.about-heading {
+  font-size: clamp(42px, 6.5vw, 105px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.06em;
+  margin-bottom: 55px;
+}
+
+.about-heading span {
+  color: #455ce9;
+}
+
+/* Personal introduction */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.about-description h3 {
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.about-description p {
+  font-size: 18px;
+  line-height: 1.85;
+  color: #666;
+  margin-bottom: 18px;
+}
+
+.about-description .about-highlight {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1c1d20;
+  margin-top: 25px;
+}
+
+.about-project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  border-bottom: 1px solid #1c1d20;
+  padding-bottom: 7px;
+  margin-top: 10px;
+  transition: color 0.3s ease;
+}
+
+.about-project-link:hover {
+  color: #455ce9;
+  border-color: #455ce9;
+}
+
+/* Magnetic contact button */
+
+.about-magnetic {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-magnetic .magnetic-button {
+  width: 185px;
+  height: 185px;
+  background: #1c1d20;
+  display: flex;
+  gap: 10px;
+  font-size: 18px;
+}
+
+.about-magnetic .magnetic-button:hover {
+  background: #455ce9;
+}
+
+/* Service cards */
+
+.about-services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 90px;
+}
+
+.about-service-card {
+  padding: 28px 20px 35px;
+  border-top: 1px solid #cfcfcf;
+  border-radius: 0 0 15px 15px;
+  transition:
+    background 0.4s ease,
+    color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.service-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.service-card-top span {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #777;
+}
+
+.service-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaeaea;
+  border-radius: 50%;
+  margin: 35px 0 25px;
+  transition: background 0.4s ease;
+}
+
+.about-service-card h3 {
+  font-size: clamp(21px, 2vw, 32px);
+  font-weight: 500;
+  letter-spacing: -1px;
+  margin-bottom: 15px;
+}
+
+.about-service-card p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #666;
+}
+
+.about-service-card:hover {
+  background: #1c1d20;
+  color: white;
+  box-shadow: 0 15px 40px #00000015;
+}
+
+.about-service-card:hover p,
+.about-service-card:hover .service-card-top span {
+  color: #ccc;
+}
+
+.about-service-card:hover .service-icon {
+  background: #455ce9;
+  color: white;
+}
+
+/* Client contact banner */
+
+.about-cta {
+  margin-top: 65px;
+  padding: 40px;
+  background: #1c1d20;
+  color: white;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.about-cta span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #aaa;
+}
+
+.about-cta h3 {
+  font-size: clamp(27px, 3vw, 45px);
+  font-weight: 500;
+  letter-spacing: -1.5px;
+  margin: 12px 0;
+}
+
+.about-cta p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #bbb;
+}
+
+.about-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 17px 23px;
+  background: #455ce9;
+  border-radius: 100px;
+  white-space: nowrap;
+  font-size: 14px;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.about-whatsapp:hover {
+  background: #3444c7;
+  transform: translateY(-4px);
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 75px 6%;
+  }
+
+  .about-header {
+    margin-bottom: 30px;
+  }
+
+  .about-heading {
+    font-size: clamp(39px, 9vw, 65px);
+    margin-bottom: 35px;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-description p {
+    font-size: 16px;
+  }
+
+  .about-magnetic {
+    justify-content: flex-start;
+  }
+
+  .about-magnetic .magnetic-button {
+    width: 125px;
+    height: 125px;
+    font-size: 15px;
+  }
+
+  .about-services {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 55px;
+  }
+
+  .about-service-card {
+    padding: 25px 15px;
+  }
+
+  .about-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+    margin-top: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .freelance-dot {
+    animation: none;
+  }
+
+  .about-service-card,
+  .about-whatsapp {
+    transition: none;
+  }
+}
